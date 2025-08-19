@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Signup Form Project - A responsive signup form designed based on Figma.">
+  <title>Signup Form Project</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="download.png">
+</head>
+<body>
+  
+  <!-- Header Section -->
+  <header>
+    <h1>Welcome to Our Signup Page</h1>
+    <p>Please create your account by filling out the form below.</p>
+  </header>
+  
+  <!-- Main Content -->
+  <main>
+    <section class="form-container">
+      <form action="#" method="POST">
+        
+        <!-- Email -->
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+        
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        
+        <!-- Confirm Password -->
+        <label for="confirm-password">Confirm Password:</label>
+        <input type="password" id="confirm-password" name="confirm-password" required>
+        
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+        
+        <!-- Radio Buttons (Gender Example) -->
+        <fieldset>
+          <legend>Gender:</legend>
+          <label><input type="radio" name="gender" value="male" required> Male</label>
+          <label><input type="radio" name="gender" value="female" required> Female</label>
+          <label><input type="radio" name="gender" value="other" required> Other</label>
+        </fieldset>
+        
+        <!-- Checkbox -->
+        <label>
+          <input type="checkbox" name="terms" required>
+          I agree to the Terms & Conditions
+        </label>
+        
+        <!-- Submit Button -->
+        <button type="submit">Sign Up</button>
+        
+      </form>
+    </section>
+  </main>
+  
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2025 Signup Project. All rights reserved.</p>
+    <a href="#">Privacy Policy</a> | <a href="#">Contact</a>
+  </footer>
+  
+</body>
+</html>
